@@ -7,9 +7,21 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Dependencies
+node_modules/
+
+# Build output
 dist
 dist-ssr
+out
+.output
+
+# Environment variables — never commit these
+.env
+.env.*
+!.env.example
+
+# Local only
 *.local
 
 # Editor directories and files
@@ -23,4 +35,27 @@ dist-ssr
 *.sln
 *.sw?
 
+# Vercel
 .vercel
+
+# Cache
+.cache
+.parcel-cache
+.npm
+.eslintcache
+.firebase/
+
+# Coverage
+coverage
+*.lcov
+.nyc_output
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
+
+# Misc
+*.tgz
+*.tsbuildinfo
+.node_repl_history
