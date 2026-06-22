@@ -43,7 +43,7 @@ Most calendar and task apps are bloated, subscription-locked, or just not enjoya
 No app store needed. PiP runs as a web app in your phone's browser.
 
 1. On your PC, sign in to PiP through the sidebar so your data is in the cloud
-2. Open your phone's browser and go to the PiP web app: **[your-vercel-url.vercel.app]**
+2. Open your phone's browser and go to the PiP web app: **https://my-calender-app-indol.vercel.app**
 3. Sign in with the same account
 4. **Add to Home Screen** so it feels like a real app:
    - **iPhone (Safari)** — tap the Share button → scroll down → tap **Add to Home Screen** → tap Add
@@ -100,7 +100,7 @@ No app store needed. PiP runs as a web app in your phone's browser.
 ### Setup
 
 ```bash
-git clone https://github.com/your-username/pip.git
+git clone https://github.com/VengeanceGH/my-calender-app.git
 cd pip
 npm install
 ```
